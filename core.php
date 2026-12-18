@@ -5,7 +5,7 @@
  * Description: A collection of utilities, helpers and best practices for WordPress.
  * Author: Reaktiv Studios
  * Author URI: https://reaktiv.co
- * Version: 0.1.0
+ * Version: 2.2.0
  * License: GPL2+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  *
@@ -14,7 +14,7 @@
 
 define( 'RKV_CORE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'RKV_CORE_URL', plugin_dir_url( __FILE__ ) );
-define( 'RKV_CORE_VERSION', '0.1.0' );
+define( 'RKV_CORE_VERSION', '2.2.0' );
 
 /**
  * Autoloader

@@ -6,6 +6,7 @@ A collection of utilities, helpers and best practices at the foundation of what 
 - [CLI](doc/guides/CLI.md)
 - [Cache](docs/guides/Cache.md)
 - [Comments](docs/guides/Comments.md)
+- [Dot TXT (robots.txt, llms.txt)](docs/guides/Dot_Txt.md)
 - [Icons](docs/guides/Icons.md)
 - [Post Types](docs/guides/Post_Type.md)
 
