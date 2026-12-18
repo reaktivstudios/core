@@ -7,6 +7,7 @@
 	- [Post Type](./guides/Post_Type.md)
 	- [Cache](./guides/Cache.md)
 	- [Icons](./guides/Icons.md)
+	- [Dot TXT](./guides/Dot_Txt.md)
 
 - Contributing
 	- [Contributing Guidelines](./contributing/contributing-guidelines.md)
